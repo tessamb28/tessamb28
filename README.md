@@ -1,6 +1,6 @@
 # Hi, I'm Tessa Martínez Botella
 
-Industrial Informatics and Robotics Engineering student at Universitat Politècnica de València (UPV).
+Industrial Informatics and Robotics student at Universitat Politècnica de València (UPV).
 
 Interested in embedded systems, robotics, industrial automation, artificial intelligence and systems integration.
 
