@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Tessa Martínez Botella
 
-<!--
-**tessamb28/tessamb28** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Industrial Informatics and Robotics Engineering student at Universitat Politècnica de València (UPV).
 
-Here are some ideas to get you started:
+Interested in embedded systems, robotics, industrial automation, artificial intelligence and systems integration.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Areas of interest
+
+- Embedded and real-time systems
+- Robotics and industrial automation
+- Industrial communication protocols
+- Artificial intelligence and computer vision
+- Systems integration
+
+## Technical skills
+
+| Area | Technologies |
+| --- | --- |
+| Programming | Python, C, C++, Ada, TypeScript |
+| Robotics & Automation | ROS 2, FlexSim |
+| Industrial Communications | OPC UA, MQTT, TCP/IP, UDP |
+| Artificial Intelligence | Machine Learning, NLP, Computer Vision |
+| Development & Integration | Next.js, React, PostgreSQL, REST APIs |
+| Tools | Linux, Git, GitHub, Qt, QML, Figma |
+
+## Education
+
+**BSc in Industrial Informatics and Robotics Engineering**  
+Universitat Politècnica de València (UPV)  
+2024 – 2028 (expected)
+
+## Connect with me
+
+[LinkedIn](https://www.linkedin.com/in/tessamartinezbotella/)
