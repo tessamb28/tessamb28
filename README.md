@@ -25,7 +25,7 @@ Interested in embedded systems, robotics, industrial automation, artificial inte
 
 ## Education
 
-**BSc in Industrial Informatics and Robotics **  
+**BSc in Industrial Informatics and Robotics**  
 Universitat Politècnica de València (UPV)  
 2024 – 2028 (expected)
 
